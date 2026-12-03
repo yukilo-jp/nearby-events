@@ -9,7 +9,7 @@
     "center_label": "市貝町役場",
     "coordinate_source_url": "https://www.town.ichikai.tochigi.jp/div/shoubou/pdf/bousaimusenn/eriazu.pdf"
   },
-  "coverage_note": "対象13都県の部分収集。11/30は市貝町周辺の一部公式情報を確認。全域・既存全件は未網羅。終了済み記録は履歴用。",
+  "coverage_note": "13都県の一部の公式確認済みイベントと履歴を掲載。2026-12-03は市貝町の個別告知を部分確認。全域・既存全件は未網羅。終了済みは履歴用。",
   "events": [
     {
       "id": "oyama-20261114-balloon-fiesta",
@@ -4646,9 +4646,31 @@
       "source_url": "https://m-mashiko.com/event/3863/",
       "official_url": "https://m-mashiko.com/event/3863/",
       "checked_on": "2026-11-30"
+    },
+    {
+      "id": "ichikai-20261205-health-fair",
+      "title": "健康増進フェア",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "start_time": "09:30",
+      "end_time": "13:30",
+      "prefecture": "栃木県",
+      "municipality": "市貝町",
+      "venue": "道の駅サシバの里いちかい 農産物直売所前",
+      "address": "栃木県芳賀郡市貝町大字市塙1270",
+      "latitude": 36.54268896049615,
+      "longitude": 140.095637217164,
+      "coordinate_status": "venue_approximate",
+      "coordinate_source_url": "https://www.michinoeki-ichikai.jp/access/",
+      "summary": "野菜摂取量と血管年齢の測定。参加先着100名に地元農産物を進呈。みかん詰め放題・野菜セット販売もあり。終了は13:30頃、販売はなくなり次第終了。測定料金・予約条件は未確認。座標は施設代表地点。",
+      "source_name": "道の駅サシバの里いちかい公式",
+      "official_url": "https://www.michinoeki-ichikai.jp/event/2121/",
+      "source_url": "https://www.michinoeki-ichikai.jp/event/2121/",
+      "checked_on": "2026-12-03",
+      "category": "体験"
     }
   ],
-  "generated_on": "2026-11-30",
+  "generated_on": "2026-12-03",
   "holiday_dates": [
     "2027-01-01",
     "2027-01-11"
