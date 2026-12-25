@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "partial",
-  "checked_on": "2026-12-18",
+  "checked_on": "2026-12-26",
   "target_regions": [
     "関東",
     "甲信越",
@@ -15,6 +15,7 @@
     "埼玉県 さいたま市",
     "埼玉県 上尾市",
     "埼玉県 北本市",
+    "埼玉県 小川町",
     "埼玉県 春日部市",
     "埼玉県 狭山市",
     "宮城県 仙台市",
@@ -32,6 +33,7 @@
     "山梨県 山梨市",
     "山梨県 甲府市",
     "新潟県 三条市",
+    "新潟県 妙高市",
     "新潟県 弥彦村",
     "新潟県 新潟市",
     "新潟県 新潟市中央区",
@@ -39,12 +41,14 @@
     "東京都 千代田区",
     "東京都 墨田区",
     "東京都 大田区",
+    "東京都 新宿区",
     "東京都 武蔵野市",
     "東京都 江東区",
     "東京都 港区",
     "栃木県 下野市",
     "栃木県 佐野市",
     "栃木県 宇都宮市",
+    "栃木県 宇都宮市・鹿沼市",
     "栃木県 小山市",
     "栃木県 市貝町",
     "栃木県 栃木市",
@@ -70,6 +74,7 @@
     "福島県 郡山市",
     "群馬県 上野村",
     "群馬県 前橋市",
+    "群馬県 前橋市・高崎市ほか",
     "群馬県 安中市",
     "群馬県 桐生市",
     "群馬県 玉村町",
@@ -87,16 +92,16 @@
     "長野県 長和町",
     "長野県 長野市"
   ],
-  "published_events": 250,
+  "published_events": 267,
   "located_events": 214,
-  "unlocated_events": 36,
+  "unlocated_events": 53,
   "contains_personal_location": false,
   "automation": {
     "schedule": "毎日06:00 Asia/Tokyo",
     "environment": "local Codex; Mac must be awake and app running",
     "unattended_first_run_verified": false
   },
-  "note": "2026-12-18確認分：対象13都県を複数検索し、公式情報で確認できたイベント19件を追加。部分確認のためstatus=partial。",
+  "note": "2026-12-26 JST更新。公式発表で確認できたイベント16件を追加。13都県全域の巡回は未完了のため partial。未確認の座標はnull/unverified。",
   "manual_run": {
     "checked_on": "2026-11-04",
     "environment": "ChatGPT manual one-off run",
@@ -408,6 +413,25 @@
         "https://25soyukai.wixsite.com/mysite"
       ],
       "note": "HondaFes/Honda祭り/ホンダ祭り、2027/27、双友会、芳賀・さくらを組み合わせ検索し前年公式導線も確認。開催発表を見つけられず、未発表とは断定しない。"
+    },
+    {
+      "id": "honda-soyukai-haga-sakura",
+      "year": 2026,
+      "checked_on": "2026-12-26",
+      "status": "scheduled_date_elapsed_actual_result_unconfirmed",
+      "source_url": "https://www.26hondafes-heartstudios.com/",
+      "note": "公式サイトで2026年11月29日の開催予定を確認。開催後の実施結果は公式情報で未確認。"
+    },
+    {
+      "id": "honda-soyukai-haga-sakura",
+      "year": 2027,
+      "checked_on": "2026-12-26",
+      "status": "official_announcement_not_found_in_current_search",
+      "source_urls": [
+        "https://www.26hondafes-heartstudios.com/",
+        "https://25soyukai.wixsite.com/mysite"
+      ],
+      "note": "公式導線および2027/27・HondaFes・Honda祭り等の公開検索で2027年の発表を確認できず。未発表とは断定せず継続監視。"
     }
   ],
   "supplemental_run": {
@@ -4283,5 +4307,387 @@
     ],
     "scope_note": "対象13都県に複数の発見検索を実施。一部の地域・施設で公式情報の複数系統確認と全ページ巡回が未完了。全域網羅ではない。",
     "coordinate_note": "新規の3件は既存検証済みのベルモール・カリヨンプラザと同一会場の公式アクセス位置を使用。その他の新規会場はnull/unverified。"
+  },
+  "daily_run_20261226": {
+    "checked_on": "2026-12-26",
+    "window_start": "2026-12-26",
+    "window_end": "2027-02-24",
+    "status": "partial",
+    "added": [
+      "gunma-20270101-newyear-ekiden",
+      "tochigi-20270117-ichigo-kingdom-day",
+      "tochigi-20270105-azemichi-newyear-sale",
+      "saitama-20270116-sdgs-fair",
+      "chiba-20270115-flower-festival",
+      "tokyo-20261220-tokyo-prism",
+      "nagano-20270210-tomyo-festival",
+      "niigata-20270113-nice-conference",
+      "niigata-20270122-spring-festival",
+      "niigata-20270209-joetsu-rice-fair",
+      "miyagi-20270211-nazokon",
+      "fukushima-20270109-dezomeshiki",
+      "fukushima-20270114-digital-workshop",
+      "fukushima-20270120-digital-seminar",
+      "saitama-20261226-ogawamachi-newyear",
+      "yamanashi-20270102-kouko-newyear",
+      "yamanashi-20270114-bino-kyoen"
+    ],
+    "modified": [],
+    "cancelled": 0,
+    "published_events": 267,
+    "located_events": 214,
+    "unlocated_events": 53,
+    "prefecture_checks": {
+      "茨城県": {
+        "status": "partial",
+        "published_events": 15,
+        "added": 0,
+        "search_types": [
+          "県公式文化・スポーツ情報",
+          "WalkerPlus発見検索",
+          "道の駅・イオン系施設検索"
+        ],
+        "confirmed_sources": [
+          "茨城県公式文化情報",
+          "JR東日本水戸事業本部（けんしんエキナカマルシェ）"
+        ],
+        "note": "県公式文化情報、JR東日本の催事情報等を確認。道の駅・市町村・各施設の全巡回は未完了。"
+      },
+      "栃木県": {
+        "status": "partial",
+        "published_events": 110,
+        "added": 2,
+        "search_types": [
+          "県公式イベント情報",
+          "自治体・観光公式",
+          "農産直売所/商業施設"
+        ],
+        "confirmed_sources": [
+          "栃木県公式サイト",
+          "農産直売所あぜみち公式サイト",
+          "ベルモール公式"
+        ],
+        "note": "いちご王国イベントとあぜみち初売りを追加。FKD・イオン・各道の駅と全市町村の巡回は未完了。"
+      },
+      "群馬県": {
+        "status": "partial",
+        "published_events": 10,
+        "added": 1,
+        "search_types": [
+          "県公式イベント・報道発表",
+          "自治体・観光情報",
+          "WalkerPlus発見検索"
+        ],
+        "confirmed_sources": [
+          "群馬県公式サイト"
+        ],
+        "note": "ニューイヤー駅伝の県庁・県内催事情報を確認。県内自治体・施設巡回は未完了。"
+      },
+      "埼玉県": {
+        "status": "partial",
+        "published_events": 13,
+        "added": 2,
+        "search_types": [
+          "県公式イベント情報",
+          "市公式イベントカレンダー",
+          "商業施設・WalkerPlus検索"
+        ],
+        "confirmed_sources": [
+          "埼玉県公式サイト",
+          "道の駅おがわまち公式サイト"
+        ],
+        "note": "SDGsフェアと道の駅おがわまち年末年始イベントを追加。県内の他市町村・道の駅巡回は未完了。"
+      },
+      "千葉県": {
+        "status": "partial",
+        "published_events": 19,
+        "added": 1,
+        "search_types": [
+          "県公式イベント・報道発表",
+          "観光協会・市町村カレンダー",
+          "商業施設検索"
+        ],
+        "confirmed_sources": [
+          "千葉県公式サイト"
+        ],
+        "note": "第47回フラワーフェスティバルの日程・一般公開日・参加条件を確認。県内市町村・施設巡回は未完了。"
+      },
+      "東京都": {
+        "status": "partial",
+        "published_events": 12,
+        "added": 1,
+        "search_types": [
+          "都公式報道発表",
+          "自治体イベントカレンダー",
+          "WalkerPlus発見検索"
+        ],
+        "confirmed_sources": [
+          "東京都財務局公式サイト"
+        ],
+        "note": "TOKYO PRISMの会場別点灯時間を確認して追加。都内全自治体・施設の巡回は未完了。"
+      },
+      "神奈川県": {
+        "status": "partial",
+        "published_events": 15,
+        "added": 0,
+        "search_types": [
+          "県観光公式",
+          "市町村・施設イベント検索",
+          "WalkerPlus発見検索"
+        ],
+        "confirmed_sources": [
+          "観光かながわNOW"
+        ],
+        "note": "県観光公式の年末年始特集を確認。今回新規掲載なし。自治体・会場サイトの全巡回は未完了。"
+      },
+      "山梨県": {
+        "status": "partial",
+        "published_events": 9,
+        "added": 2,
+        "search_types": [
+          "県公式イベント情報",
+          "県立施設公式",
+          "市町村イベント一覧"
+        ],
+        "confirmed_sources": [
+          "山梨県公式サイト"
+        ],
+        "note": "考古博deお正月とやまなし美の競演2027を追加。県内全自治体・施設巡回は未完了。"
+      },
+      "長野県": {
+        "status": "partial",
+        "published_events": 12,
+        "added": 1,
+        "search_types": [
+          "県公式観光情報",
+          "市町村・観光協会情報",
+          "WalkerPlus発見検索"
+        ],
+        "confirmed_sources": [
+          "長野県公式観光情報（歩く旅だより）"
+        ],
+        "note": "長野灯明まつりの今季日程・点灯時刻を確認。長野県内の他地域巡回は未完了。"
+      },
+      "新潟県": {
+        "status": "partial",
+        "published_events": 11,
+        "added": 3,
+        "search_types": [
+          "県公式イベント・報道発表",
+          "市町村・観光公式",
+          "施設情報検索"
+        ],
+        "confirmed_sources": [
+          "新潟県公式サイト",
+          "新潟県上越地域振興局公式サイト"
+        ],
+        "note": "春節祭、国際会議、お米フェアを追加。県内市町村・会場・道の駅巡回は未完了。"
+      },
+      "宮城県": {
+        "status": "partial",
+        "published_events": 14,
+        "added": 1,
+        "search_types": [
+          "県公式イベントカレンダー",
+          "地域観光公式",
+          "商業施設検索"
+        ],
+        "confirmed_sources": [
+          "宮城県公式サイト"
+        ],
+        "note": "恋するナゾコンの日程・会場・申込条件を確認。県内市町村・施設巡回は未完了。"
+      },
+      "山形県": {
+        "status": "partial",
+        "published_events": 16,
+        "added": 0,
+        "search_types": [
+          "県観光公式イベントカレンダー",
+          "市町村公式イベント",
+          "WalkerPlus発見検索"
+        ],
+        "confirmed_sources": [
+          "おいしい山形イベントカレンダー",
+          "やまがたへの旅"
+        ],
+        "note": "県観光イベントカレンダーで開催候補を確認。既掲載分との重複を除き、追加掲載なし。会場公式確認・全自治体巡回は未完了。"
+      },
+      "福島県": {
+        "status": "partial",
+        "published_events": 11,
+        "added": 3,
+        "search_types": [
+          "市公式イベント情報",
+          "県公式イベント検索",
+          "WalkerPlus発見検索"
+        ],
+        "confirmed_sources": [
+          "福島市公式サイト"
+        ],
+        "note": "福島市消防出初式とデジタルものづくりワークショップ・セミナーを追加。県内他市町村巡回は未完了。"
+      }
+    },
+    "verified_sources": [
+      {
+        "name": "内閣府 2027年祝日表",
+        "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+      },
+      {
+        "name": "群馬県公式 ニューイヤー駅伝2027",
+        "url": "https://www.pref.gunma.jp/page/778045.html"
+      },
+      {
+        "name": "栃木県公式 いちご王国・栃木の日",
+        "url": "https://www.pref.tochigi.lg.jp/p01/documents/20261204081946.pdf"
+      },
+      {
+        "name": "農産直売所あぜみち公式",
+        "url": "https://minnano-azemichi.com/blogs/%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/2027%E5%B9%B41%E6%9C%885%E6%97%A5%E7%81%AB9%E6%99%82%E9%96%8B%E5%BA%97-%E8%BE%B2%E7%94%A3%E7%9B%B4%E5%A3%B2%E6%89%80%E3%81%82%E3%81%9C%E3%81%BF%E3%81%A1-%E6%96%B0%E6%98%A5%E5%88%9D%E5%A3%B2%E3%82%8A%E9%96%8B%E5%82%AC-%E6%96%B0%E7%B1%B32-027%E5%86%86-%E3%81%8A%E3%81%97%E3%82%8B%E3%81%93%E6%8C%AF%E3%82%8B%E8%88%9E%E3%81%84-%E9%99%90%E5%AE%9A%E7%A6%8F%E8%A2%8B"
+      },
+      {
+        "name": "埼玉県公式 SDGsフェア",
+        "url": "https://www.pref.saitama.lg.jp/a0102/news/page/news2026122501.html"
+      },
+      {
+        "name": "道の駅おがわまち公式",
+        "url": "https://www.michinoeki-ogawamachi.com/news.php"
+      },
+      {
+        "name": "千葉県公式 フラワーフェスティバル",
+        "url": "https://www.pref.chiba.lg.jp/seisan/press/2026/flower-festival47.html"
+      },
+      {
+        "name": "東京都財務局公式 TOKYO PRISM",
+        "url": "https://www.zaimu.metro.tokyo.lg.jp/information/topics/r8/tokyoprism"
+      },
+      {
+        "name": "長野県公式観光情報",
+        "url": "https://www.pref.nagano.lg.jp/tokyokanko/pressreleases/documents/2027arukumadayori1gatsugou.pdf"
+      },
+      {
+        "name": "新潟県公式 春節祭",
+        "url": "https://www.pref.niigata.lg.jp/site/kokusai/niigatasyunsetsusai.html"
+      },
+      {
+        "name": "新潟県公式 国際会議",
+        "url": "https://www.pref.niigata.lg.jp/site/kokusai/nice2027.html"
+      },
+      {
+        "name": "新潟県公式 お米フェア",
+        "url": "https://www.pref.niigata.lg.jp/sec/jouetsu_norin/seisan-yusyutumai0209.html"
+      },
+      {
+        "name": "宮城県公式 ナゾコン",
+        "url": "https://www.pref.miyagi.jp/soshiki/kosodate/nazokon2027.html"
+      },
+      {
+        "name": "山梨県公式 考古博deお正月",
+        "url": "https://www.pref.yamanashi.jp/event/kouko-hak/0801/shougatsu.html"
+      },
+      {
+        "name": "山梨県公式 美の競演",
+        "url": "https://www.pref.yamanashi.jp/bunka/r7kenbunsai/r7sougoutenzi.html"
+      },
+      {
+        "name": "福島市公式 消防出初式",
+        "url": "https://www.city.fukushima.fukushima.jp/bosai-anzen/shobo/1/6/12052.html"
+      },
+      {
+        "name": "福島市公式 デジタルものづくり",
+        "url": "https://www.city.fukushima.fukushima.jp/soshiki/5/1020/1072/2/21060.html"
+      },
+      {
+        "name": "WalkerPlus（発見用・公式照合済みの事実のみ掲載）",
+        "url": "https://www.walkerplus.com/event_list/01/ar0300/eg0000/"
+      },
+      {
+        "name": "道の駅ましこ（イベント一覧を確認）",
+        "url": "https://m-mashiko.com/"
+      },
+      {
+        "name": "ベルモール公式（検索結果で予定確認、詳細ページ取得に失敗）",
+        "url": "https://www.bellmall.co.jp/event/"
+      },
+      {
+        "name": "HondaFes公式（2026/2027確認）",
+        "url": "https://www.26hondafes-heartstudios.com/"
+      },
+      {
+        "name": "25Honda祭公式（過年度導線確認）",
+        "url": "https://25soyukai.wixsite.com/mysite"
+      }
+    ],
+    "holiday_check": {
+      "source_url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+      "checked_on": "2026-12-26",
+      "dates_in_window": [
+        "2027-01-01",
+        "2027-01-11",
+        "2027-02-11",
+        "2027-02-23"
+      ],
+      "note": "内閣府の令和9年公式表で対象期間内の元日、成人の日、建国記念の日、天皇誕生日を確認。"
+    },
+    "recurring_checks": [
+      {
+        "id": "honda-soyukai-haga-sakura",
+        "year": 2026,
+        "checked_on": "2026-12-26",
+        "status": "scheduled_date_elapsed_actual_result_unconfirmed",
+        "source_url": "https://www.26hondafes-heartstudios.com/",
+        "note": "公式サイトで2026年11月29日の開催予定を確認。開催後の実施結果は公式情報で未確認。"
+      },
+      {
+        "id": "honda-soyukai-haga-sakura",
+        "year": 2027,
+        "checked_on": "2026-12-26",
+        "status": "official_announcement_not_found_in_current_search",
+        "source_urls": [
+          "https://www.26hondafes-heartstudios.com/",
+          "https://25soyukai.wixsite.com/mysite"
+        ],
+        "note": "公式導線と2027/27・HondaFes・Honda祭り等の公開検索で2027年発表を確認できず。未発表とは断定せず継続監視。"
+      }
+    ],
+    "source_gaps": [
+      {
+        "name": "FKD宇都宮店・インターパーク店、各イオン・イオンモール、全道の駅",
+        "checked_on": "2026-12-26",
+        "reason": "地域名と施設種別で公開検索を実施。あぜみち、道の駅おがわまち、ベルモール等一部を確認したが、全店・全施設のイベントページ巡回は未完了。FKD公式の個別催事告知は今回確定できず。"
+      },
+      {
+        "name": "13都県の全市町村自治体カレンダー・観光協会",
+        "checked_on": "2026-12-26",
+        "reason": "県公式・市公式・観光公式を複数確認したが、各都県で3種の発見検索と2系統の公式確認を完了していない。未網羅。"
+      },
+      {
+        "name": "基地公開・企業祭・工場祭・オープンファクトリー",
+        "checked_on": "2026-12-26",
+        "reason": "今回の調査では一般参加条件を確認できる新規開催情報を確定できず。未確認を開催なしとは扱わない。"
+      },
+      {
+        "name": "ベルモール詳細イベントページ",
+        "checked_on": "2026-12-26",
+        "reason": "公式検索結果には開催予定が表示されたが、イベント詳細ページ取得が失敗したため詳細条件は追加確認できず。"
+      },
+      {
+        "name": "道の駅ましこ 新春初売り・マネー講座",
+        "checked_on": "2026-12-26",
+        "reason": "公式トップで開催告知は確認したが、各イベント詳細ページを開いて日時・参加条件の全項目を照合できず、今回は掲載を保留。"
+      }
+    ],
+    "scope_note": "13都県すべてで検索は試みたが、各県最低3種類の発見検索・2系統の情報源確認は完了していない。今回確認できた公式情報を追加し、掲載地域は部分的。全域を網羅していない。",
+    "coordinate_note": "今回追加した会場は公式住所を掲載し、厳密な会場地点座標を今回の調査で照合できなかったため latitude/longitude=null、coordinate_status=unverified とした。"
+  },
+  "holiday_check": {
+    "source_url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+    "checked_on": "2026-12-26",
+    "dates_in_window": [
+      "2027-01-01",
+      "2027-01-11",
+      "2027-02-11",
+      "2027-02-23"
+    ],
+    "note": "内閣府の令和9年公式表で対象期間内の元日、成人の日、建国記念の日、天皇誕生日を確認。"
   }
 }
