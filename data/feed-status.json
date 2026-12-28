@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "partial",
-  "checked_on": "2026-12-26",
+  "checked_on": "2026-12-28",
   "target_regions": [
     "関東",
     "甲信越",
@@ -92,9 +92,9 @@
     "長野県 長和町",
     "長野県 長野市"
   ],
-  "published_events": 267,
+  "published_events": 274,
   "located_events": 214,
-  "unlocated_events": 53,
+  "unlocated_events": 60,
   "contains_personal_location": false,
   "automation": {
     "schedule": "毎日06:00 Asia/Tokyo",
@@ -4680,14 +4680,64 @@
     "coordinate_note": "今回追加した会場は公式住所を掲載し、厳密な会場地点座標を今回の調査で照合できなかったため latitude/longitude=null、coordinate_status=unverified とした。"
   },
   "holiday_check": {
+    "checked_on": "2026-12-28",
     "source_url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
-    "checked_on": "2026-12-26",
-    "dates_in_window": [
+    "dates": [
       "2027-01-01",
       "2027-01-11",
       "2027-02-11",
       "2027-02-23"
     ],
-    "note": "内閣府の令和9年公式表で対象期間内の元日、成人の日、建国記念の日、天皇誕生日を確認。"
+    "window_start": "2026-12-28",
+    "window_end": "2027-02-26"
+  },
+  "daily_run_20261228": {
+    "checked_on": "2026-12-28",
+    "window_start": "2026-12-28",
+    "window_end": "2027-02-26",
+    "status": "partial",
+    "added_events": 7,
+    "updated_events": 0,
+    "removed_expired_events": 0,
+    "search_scope": "関東7都県・甲信越3県・南東北3県。13都県を検索対象とし、公式確認できた一部地域の催しを掲載。各県3種検索・2系統確認の網羅条件には未達。",
+    "verified_sources": [
+      "https://m-mashiko.com/event/3962/",
+      "https://www.jreast.co.jp/press/2026/mito_j/20261223_m02.pdf",
+      "https://shortshorts-yamagata-sendai.jp/schedule/index.html",
+      "https://fujisan.ne.jp/news/6007/",
+      "https://michinoku-park.info/event-calendar/?event_month=2027-01",
+      "https://www.pref.miyagi.jp/soshiki/oksgsin-e/event-2021.html",
+      "https://www.jreast.co.jp/press/2026/tochigi_j/20261104_t02.pdf",
+      "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+    ],
+    "unverified_or_incomplete": [
+      "13都県すべてで最低3種の発見検索と最低2系統の公式情報源を満たしたとはいえない。",
+      "市区町村カレンダー、道の駅、あぜみち各店、イオン各施設、ベルモール、FKD各店の個別ページ確認に未了がある。",
+      "一部会場の公式地図座標は未検証。",
+      "HondaFes 2027の公式発表は今回の検索で確認できず、未発表か検索漏れかは断定できない。"
+    ],
+    "failed_sources": [
+      {
+        "name": "ベルモール公式イベント詳細",
+        "url": "https://www.bellmall.co.jp/event/",
+        "reason": "イベント一覧のページを開けず、検索結果で日付のある情報を確認できた範囲に限定。"
+      }
+    ],
+    "recurring_checks": {
+      "HondaFes": {
+        "year_2026": {
+          "checked_on": "2026-12-28",
+          "status": "開催済み。公式情報の当年再確認は未了。",
+          "evidence_url": null,
+          "notes": "終了済み日程を新規掲載せず。"
+        },
+        "year_2027": {
+          "checked_on": "2026-12-28",
+          "status": "official_announcement_not_found_in_current_search",
+          "evidence_url": null,
+          "notes": "2027年／27、HondaFes・Honda祭り・ホンダ祭り・双友会・芳賀／さくら地区の組合せで検索したが公式発表を特定できず。未発表とは断定しない。"
+        }
+      }
+    }
   }
 }
