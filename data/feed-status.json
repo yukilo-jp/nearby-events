@@ -1,13 +1,14 @@
 {
   "schema_version": 1,
   "status": "partial",
-  "checked_on": "2026-12-28",
+  "checked_on": "2026-12-30",
   "target_regions": [
     "関東",
     "甲信越",
     "南東北"
   ],
   "published_municipalities": [
+    "千葉県 勝浦市",
     "千葉県 千葉市",
     "千葉県 旭市",
     "千葉県 柏市",
@@ -20,6 +21,7 @@
     "埼玉県 狭山市",
     "宮城県 仙台市",
     "宮城県 多賀城市",
+    "宮城県 川崎町",
     "宮城県 東松島市",
     "宮城県 柴田町",
     "宮城県 気仙沼市",
@@ -69,12 +71,14 @@
     "神奈川県 秦野市",
     "神奈川県 藤沢市",
     "福島県 いわき市",
+    "福島県 只見町",
     "福島県 富岡町",
     "福島県 福島市",
     "福島県 郡山市",
     "群馬県 上野村",
     "群馬県 前橋市",
     "群馬県 前橋市・高崎市ほか",
+    "群馬県 太田市",
     "群馬県 安中市",
     "群馬県 桐生市",
     "群馬県 玉村町",
@@ -83,7 +87,9 @@
     "茨城県 つくば市",
     "茨城県 ひたちなか市",
     "茨城県 土浦市",
+    "茨城県 坂東市",
     "茨城県 小美玉市",
+    "茨城県 水戸市",
     "茨城県 石岡市",
     "茨城県 笠間市",
     "長野県 上田市",
@@ -92,9 +98,9 @@
     "長野県 長和町",
     "長野県 長野市"
   ],
-  "published_events": 274,
+  "published_events": 291,
   "located_events": 214,
-  "unlocated_events": 60,
+  "unlocated_events": 77,
   "contains_personal_location": false,
   "automation": {
     "schedule": "毎日06:00 Asia/Tokyo",
@@ -432,6 +438,26 @@
         "https://25soyukai.wixsite.com/mysite"
       ],
       "note": "公式導線および2027/27・HondaFes・Honda祭り等の公開検索で2027年の発表を確認できず。未発表とは断定せず継続監視。"
+    },
+    {
+      "id": "honda-soyukai-haga-sakura",
+      "year": 2026,
+      "checked_on": "2026-12-30",
+      "status": "official_date_confirmed_event_completed",
+      "start_date": "2026-11-29",
+      "source_url": "https://www.26hondafes-heartstudios.com/",
+      "note": "公式サイトで2026/11/29（日）10:00〜17:30、HAGA, TOCHIGIを確認。実行日には終了済み。"
+    },
+    {
+      "id": "honda-soyukai-haga-sakura",
+      "year": 2027,
+      "checked_on": "2026-12-30",
+      "status": "official_announcement_not_found_in_current_search",
+      "source_urls": [
+        "https://www.26hondafes-heartstudios.com/",
+        "https://25soyukai.wixsite.com/mysite"
+      ],
+      "note": "2027年・27と名称・双友会・芳賀／さくらを組み合わせた検索で当年の公式案内を特定できず。未発表とは断定せず継続確認。"
     }
   ],
   "supplemental_run": {
@@ -4680,7 +4706,7 @@
     "coordinate_note": "今回追加した会場は公式住所を掲載し、厳密な会場地点座標を今回の調査で照合できなかったため latitude/longitude=null、coordinate_status=unverified とした。"
   },
   "holiday_check": {
-    "checked_on": "2026-12-28",
+    "checked_on": "2026-12-30",
     "source_url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
     "dates": [
       "2027-01-01",
@@ -4688,8 +4714,9 @@
       "2027-02-11",
       "2027-02-23"
     ],
-    "window_start": "2026-12-28",
-    "window_end": "2027-02-26"
+    "window_start": "2026-12-30",
+    "window_end": "2027-02-28",
+    "result": "2027年の国民の祝日を内閣府ページで確認。"
   },
   "daily_run_20261228": {
     "checked_on": "2026-12-28",
@@ -4738,6 +4765,110 @@
           "notes": "2027年／27、HondaFes・Honda祭り・ホンダ祭り・双友会・芳賀／さくら地区の組合せで検索したが公式発表を特定できず。未発表とは断定しない。"
         }
       }
+    }
+  },
+  "daily_run_20261230": {
+    "checked_on": "2026-12-30",
+    "window_start": "2026-12-30",
+    "window_end": "2027-02-28",
+    "status": "partial",
+    "added_events": 17,
+    "updated_events": 0,
+    "expired_pruned": 0,
+    "scope": "関東7都県、甲信越3県、南東北3県",
+    "prefectures_searched": [
+      "茨城県",
+      "栃木県",
+      "群馬県",
+      "埼玉県",
+      "千葉県",
+      "東京都",
+      "神奈川県",
+      "山梨県",
+      "長野県",
+      "新潟県",
+      "宮城県",
+      "山形県",
+      "福島県"
+    ],
+    "published_prefecture_counts": {
+      "新潟県": 11,
+      "栃木県": 116,
+      "茨城県": 18,
+      "群馬県": 11,
+      "神奈川県": 17,
+      "埼玉県": 15,
+      "東京都": 13,
+      "山形県": 17,
+      "山梨県": 11,
+      "千葉県": 20,
+      "福島県": 12,
+      "長野県": 14,
+      "宮城県": 16
+    },
+    "verified_sources": [
+      "https://www.utsunomiya-cvb.org/event/detail_30209.html",
+      "https://www.florence.jp/wp-content/uploads/2026/12/%E6%83%85%E5%A0%B1%E6%8F%90%E4%BE%9B%E3%82%B7%E3%83%BC%E3%83%88%EF%BC%88%E6%96%B0%E6%98%A5%E3%83%95%E3%83%A9%E3%83%AF%E3%83%BC%E3%82%A2%E3%83%AC%E3%83%B3%E3%82%B8%EF%BC%89.pdf",
+      "https://www.bunkajoho.pref.ibaraki.jp/detail-all.html",
+      "https://www.fukudaya.net/event/6980",
+      "https://www.fukudaya.net/event/6984",
+      "https://www.city.hiratsuka.kanagawa.jp/sangyo/page33_00174.html",
+      "https://www.pref.yamanashi.jp/bunka/r7kenbunsai/r7sougoutenzi.html",
+      "https://www.pref.yamanashi.jp/documents/128962/shougatsu-guide.pdf",
+      "https://discover-matsumoto-area.com/event/70",
+      "https://www.ueda-kanko.or.jp/event/",
+      "https://tokyoesportsfesta.jp/",
+      "https://www.city.katsuura.lg.jp/site/hinamatsuri/",
+      "https://www.aizukanko.com/event/1119",
+      "https://www.saitama-arena.co.jp/news/wp-content/uploads/sites/3/2026/11/e4d8180cbe5cd0f99a3ef63d78883761.pdf",
+      "https://ota.aeonmall.jp/event",
+      "https://minnano-azemichi.com/blogs/%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/2027%E5%B9%B41%E6%9C%885%E6%97%A5%E7%81%AB9%E6%99%82%E9%96%8B%E5%BA%97-%E8%BE%B2%E7%94%A3%E7%9B%B4%E5%A3%B2%E6%89%80%E3%81%82%E3%81%9C%E3%81%BF%E3%81%A1-%E6%96%B0%E6%98%A5%E5%88%9D%E5%A3%B2%E3%82%8A%E9%96%8B%E5%82%AC-%E6%96%B0%E7%B1%B32-027%E5%86%86-%E3%81%8A%E3%81%97%E3%82%8B%E3%81%93%E6%8C%AF%E3%82%8B%E8%88%9E%E3%81%84-%E9%99%90%E5%AE%9A%E7%A6%8F%E8%A2%8B%E3%81%8C%E5%A4%A7%E9%9B%86%E5%90%88",
+      "https://ota.aeonmall.jp/event",
+      "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+    ],
+    "incomplete_or_not_met": [
+      "13都県すべてについて最低3種類の発見検索と最低2系統の情報源を確認する条件を満たしたとはいえない。",
+      "ウォーカープラスは発見検索に利用したが、個別候補の公式照合が取れないものは追加しなかった。",
+      "自治体イベントカレンダー、道の駅各駅、あぜみち全店舗、イオン各施設、ベルモール、FKD各支店を全件網羅していない。",
+      "対象外の市区町村・施設に未確認がある。会場座標は追加分すべて未検証のため未設定。",
+      "HondaFes 2027は公式発表を検索で特定できず、未発表と断定できない。"
+    ],
+    "source_failures": [
+      {
+        "name": "ベルモール公式イベント一覧",
+        "url": "https://www.bellmall.co.jp/event/",
+        "reason": "ページ内容を取得できず、今回の差分確認に使えなかった。"
+      }
+    ],
+    "honda_fes": {
+      "year_2026": {
+        "checked_on": "2026-12-30",
+        "status": "official_date_confirmed_event_completed",
+        "evidence_url": "https://www.26hondafes-heartstudios.com/",
+        "date": "2026-11-29",
+        "notes": "公式サイトに2026/11/29（日）10:00〜17:30、HAGA, TOCHIGIを確認。実行日には終了済み。"
+      },
+      "year_2027": {
+        "checked_on": "2026-12-30",
+        "status": "official_announcement_not_found_in_current_search",
+        "evidence_urls": [
+          "https://www.26hondafes-heartstudios.com/",
+          "https://25soyukai.wixsite.com/mysite"
+        ],
+        "notes": "2027年・27とHondaFes/Honda祭り/ホンダ祭り、双友会、芳賀／さくら地区を組み合わせて確認したが、当年の公式開催案内は特定できず。未発表とは断定しない。"
+      }
+    },
+    "added_by_prefecture": {
+      "栃木県": 5,
+      "茨城県": 2,
+      "神奈川県": 2,
+      "山梨県": 1,
+      "長野県": 2,
+      "東京都": 1,
+      "千葉県": 1,
+      "福島県": 1,
+      "埼玉県": 1,
+      "群馬県": 1
     }
   }
 }
